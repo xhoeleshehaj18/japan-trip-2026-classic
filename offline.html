@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#f4f3ef">
+    <meta name="color-scheme" content="light">
+    <title>Japan 2026 · Offline</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: #f4f3ef;
+        color: #17201c;
+      }
+      * { box-sizing: border-box; }
+      body {
+        min-height: 100svh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: max(24px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+        background:
+          linear-gradient(135deg, #17201ce8, #213f5ca8),
+          url("./japan_trip_assets/hero-route-2026.webp") center / cover fixed;
+      }
+      main {
+        width: min(520px, 100%);
+        padding: clamp(26px, 7vw, 48px);
+        border: 1px solid #ffffff40;
+        border-radius: 28px;
+        background: #f4f3eff5;
+        box-shadow: 0 24px 70px #0c151233;
+      }
+      .mark {
+        width: 50px;
+        height: 50px;
+        display: grid;
+        place-items: center;
+        border-radius: 15px;
+        background: #17201c;
+        color: white;
+        font: 700 25px Georgia, serif;
+      }
+      .eyebrow {
+        margin: 28px 0 8px;
+        color: #bd412c;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 0;
+        max-width: 12ch;
+        font: 700 clamp(36px, 10vw, 58px)/.96 Georgia, serif;
+        letter-spacing: -.04em;
+      }
+      p {
+        margin: 20px 0 28px;
+        color: #59645e;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+      a, button {
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 18px;
+        border: 1px solid #17201c;
+        border-radius: 12px;
+        font: inherit;
+        font-size: 14px;
+        font-weight: 800;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      a { background: #17201c; color: white; }
+      button { background: transparent; color: #17201c; }
+      a:focus-visible, button:focus-visible { outline: 3px solid #1368ce; outline-offset: 3px; }
+      small { display: block; margin-top: 24px; color: #6c7671; line-height: 1.5; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">日</div>
+      <p class="eyebrow">Offline mode</p>
+      <h1>You’re still trip-ready.</h1>
+      <p>The live network is unavailable. Open the cached daybook or reconnect to refresh maps and external links.</p>
+      <div class="actions">
+        <a href="./Japan_Trip_2026_Improved.html#today">Open cached trip</a>
+        <button type="button" id="retry">Try again</button>
+      </div>
+      <small>Your checklists, progress and expenses stay on this device.</small>
+    </main>
+    <script>
+      document.getElementById("retry").addEventListener("click", () => location.reload());
+      addEventListener("online", () => location.replace("./Japan_Trip_2026_Improved.html#today"));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+{
+  "id": "./",
+  "name": "Our Japan Trip 2026",
+  "short_name": "Japan 2026",
+  "description": "A bilingual, offline-ready daybook for Tokyo, Kyoto, Nara, Osaka and Lake Biwa.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f4f3ef",
+  "theme_color": "#f4f3ef",
+  "categories": [
+    "travel",
+    "navigation",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./japan_trip_assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./japan_trip_assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today and next stop",
+      "short_name": "Today",
+      "description": "Open the live trip command center.",
+      "url": "./Japan_Trip_2026_Improved.html#today",
+      "icons": [
+        {
+          "src": "./japan_trip_assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Route map",
+      "short_name": "Map",
+      "description": "Open the day-by-day route map.",
+      "url": "./Japan_Trip_2026_Improved.html#map",
+      "icons": [
+        {
+          "src": "./japan_trip_assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Trip preparation",
+      "short_name": "Prep",
+      "description": "Open bookings and preparation checklists.",
+      "url": "./Japan_Trip_2026_Improved.html#bookings",
+      "icons": [
+        {
+          "src": "./japan_trip_assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
